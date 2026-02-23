@@ -37,6 +37,21 @@ La empresa quiere implementar una solución de **inteligencia predictiva** para 
 - **scikit-learn**: Machine Learning (modelos, métricas, preprocessing)
 - **Jupyter**: Entorno interactivo para análisis
 
+### Configuración del Entorno Virtual
+
+Para crear y activar un entorno virtual en Python:
+
+```bash
+# Crear entorno virtual
+python -m venv env
+
+# Activar entorno virtual
+# En Windows:
+env\Scripts\activate
+# En macOS/Linux:
+# source env/bin/activate
+```
+
 Para instalar las dependencias:
 
 ```bash
@@ -199,6 +214,7 @@ El proyecto sigue un **pipeline de Machine Learning** estructurado:
 ## 📌 Notas Importantes
 
 - Los datos provienen del análisis de Parte 1 (`datos_tratados.csv`)
+- **Parte 1 del proyecto**: [Challenge Telecom X - Parte 1: Análisis de Evasión de Clientes](https://github.com/PradoV09/Challenge-Telecom-X-an-lisis-de-evasi-n-de-clientes)
 - Modelos entrenados con validación cruzada para robustez
 - Recomendado usar Random Forest para producción (mejor balance precision/recall)
 - Próximos pasos: Despliegue en API, monitoreo de performance, re-entrenamiento
